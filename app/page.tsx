@@ -1,25 +1,11 @@
-import Header from "@/components/topbar";
+import PsxHome from "@/components/psx/PsxHome";
+import { getPinnedRepos } from "@/lib/github";
 
-import Hero from "@/components/sections/Hero/Hero";
-import Work from "@/components/sections/Work/Work";
-import Expertise from "@/components/sections/Expertise/Expertise";
-import Experience from "@/components/sections/Experience/Experience";
-import Contact from "@/components/sections/Contact/Contact";
-import HeroNew from "@/components/sections/Hero/HeroNew";
-
-export default function Page() {
+export default async function Page() {
+  const saves = await getPinnedRepos();
   return (
-    <>
-      <Header />
-
-      <main className="pt-20">
-        <HeroNew />
-        <Expertise />
-
-        <Work />
-        <Experience />
-        <Contact />
-      </main>
-    </>
+    <main className="h-dvh overflow-hidden bg-[var(--psx-bottom)]">
+      <PsxHome saves={saves} />
+    </main>
   );
 }

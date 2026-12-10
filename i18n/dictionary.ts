@@ -1,6 +1,61 @@
 
 export const dict = {
   pt: {
+    psx: {
+      introLabel: "Abertura: quarto à noite com uma TV ligada",
+      clickTv: "CLIQUE NA TV",
+      skip: "PULAR INTRO [ESC]",
+      title: "ENGENHEIRO DE SOFTWARE",
+      hint: "↑↓ NAVEGAR    ENTER SELECIONAR",
+      back: "◄ ESC VOLTAR",
+      demoLabel: "Modo demo: um joguinho de corrida nos telhados jogando sozinho",
+      leave: { title: "SAIR DO PORTFÓLIO?", body: "Você será redirecionado para outra página, numa nova aba:", yes: "► CONTINUAR", no: "CANCELAR" },
+      contact: {
+        kicker: "OPÇÕES",
+        title: "CONTATO",
+        message: "MENSAGEM",
+        online: "ONLINE",
+        open: "ABRIR",
+        cv: "CURRÍCULO",
+        cvDesc: "Currículo completo em PDF.",
+        cvFile: "/curriculo-carlos-wendorff.pdf",
+        hint: "↑↓ NAVEGAR    ENTER ABRIR",
+      },
+      about: {
+        kicker: "STATUS DO PERSONAGEM",
+        title: "SOBRE",
+        avatarAlt: "Foto de perfil de Carlos no GitHub",
+        class: "CLASSE",
+        base: "BASE",
+        guild: "GUILDA",
+        quest: "MISSÃO ATUAL",
+        training: "TREINAMENTO",
+        status: "STATUS",
+        skills: "HABILIDADES",
+      },
+      experience: {
+        kicker: "SELEÇÃO DE FASE",
+        title: "EXPERIÊNCIA",
+        phase: "FASE",
+        loot: "ITENS COLETADOS",
+        hint: "←→ ESCOLHER FASE",
+      },
+      projects: {
+        kicker: "MEMORY CARD · SLOT 1",
+        title: "PROJETOS",
+        blocks: "BLOCOS",
+        stars: "ESTRELAS",
+        open: "ABRIR NO GITHUB",
+        noDesc: "Sem descrição.",
+        hint: "↑↓ ESCOLHER SAVE    ENTER ABRIR NO GITHUB",
+      },
+      menu: [
+        { label: "PROJETOS", screen: "projects", kicker: "SAVES DO MEMORY CARD", desc: "3 projetos salvos: IoT, APIs e frontend. Abra um save para ver stack e links." },
+        { label: "EXPERIÊNCIA", screen: "experience", kicker: "SELEÇÃO DE FASE", desc: "3 fases: NAXI Fibra, V2COM e WEG." },
+        { label: "SOBRE", screen: "about", kicker: "STATUS DO PERSONAGEM", desc: "Engenheiro full stack, Java + React, mestrando em Computação Aplicada na UDESC." },
+        { label: "CONTATO", screen: "contact", kicker: "OPÇÕES", desc: "E-mail, LinkedIn e GitHub. Aberto a novas oportunidades." },
+      ],
+    },
     hello: "👋 OLÁ, EU SOU",
     role: "Engenheiro de Software",
     roleJob: "Engenheiro Full Stack",
@@ -69,7 +124,7 @@ export const dict = {
           "Entrarei em contato em breve. Obrigado!",
 
         error:
-          "Erro ao enviar mensagem. Tente novamente ou use o email diretamente.",
+          "Erro ao enviar mensagem. Tente novamente ou fale comigo pelo LinkedIn.",
 
         validationError:
           "Por favor, preencha todos os campos obrigatórios.",
@@ -405,6 +460,61 @@ export const dict = {
   },
 
   en: {
+    psx: {
+      introLabel: "Intro: a bedroom at night with a TV on",
+      clickTv: "CLICK THE TV",
+      skip: "SKIP INTRO [ESC]",
+      title: "SOFTWARE ENGINEER",
+      hint: "↑↓ NAVIGATE    ENTER SELECT",
+      back: "◄ ESC BACK",
+      demoLabel: "Demo mode: a little rooftop runner game playing itself",
+      leave: { title: "LEAVE THE PORTFOLIO?", body: "You will be taken to another page, in a new tab:", yes: "► CONTINUE", no: "CANCEL" },
+      contact: {
+        kicker: "OPTIONS",
+        title: "CONTACT",
+        message: "MESSAGE",
+        online: "ONLINE",
+        open: "OPEN",
+        cv: "RESUME",
+        cvDesc: "Full resume as a PDF.",
+        cvFile: "/resume-carlos-wendorff.pdf",
+        hint: "↑↓ NAVIGATE    ENTER OPEN",
+      },
+      about: {
+        kicker: "CHARACTER STATUS",
+        title: "ABOUT",
+        avatarAlt: "Carlos's GitHub profile picture",
+        class: "CLASS",
+        base: "BASE",
+        guild: "GUILD",
+        quest: "CURRENT QUEST",
+        training: "TRAINING",
+        status: "STATUS",
+        skills: "SKILLS",
+      },
+      experience: {
+        kicker: "STAGE SELECT",
+        title: "EXPERIENCE",
+        phase: "STAGE",
+        loot: "ITEMS COLLECTED",
+        hint: "←→ CHOOSE STAGE",
+      },
+      projects: {
+        kicker: "MEMORY CARD · SLOT 1",
+        title: "PROJECTS",
+        blocks: "BLOCKS",
+        stars: "STARS",
+        open: "OPEN ON GITHUB",
+        noDesc: "No description.",
+        hint: "↑↓ CHOOSE SAVE    ENTER OPEN ON GITHUB",
+      },
+      menu: [
+        { label: "PROJECTS", screen: "projects", kicker: "MEMORY CARD SAVES", desc: "3 saved projects: IoT, APIs and frontend. Open a save to see the stack and links." },
+        { label: "EXPERIENCE", screen: "experience", kicker: "STAGE SELECT", desc: "3 stages: NAXI Fibra, V2COM and WEG." },
+        { label: "ABOUT", screen: "about", kicker: "CHARACTER STATUS", desc: "Full stack engineer, Java + React, Master's student in Applied Computing at UDESC." },
+        { label: "CONTACT", screen: "contact", kicker: "OPTIONS", desc: "Email, LinkedIn and GitHub. Open to new opportunities." },
+      ],
+    },
     hello: "👋 HI, I'M",
 
     role: "Software Engineer",
@@ -493,7 +603,7 @@ export const dict = {
           "I'll get back to you soon. Thank you!",
 
         error:
-          "Error sending message. Try again or use direct email.",
+          "Error sending message. Try again or reach me on LinkedIn.",
 
         validationError:
           "Please fill in all required fields.",
